@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="14dp" android:background="#19191F">
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GITAWALL" android:textColor="#C6A15B" android:textSize="10sp" android:letterSpacing="0.18"/>
+ <TextView android:id="@+id/widget_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Your daily reflection" android:textColor="#F4EBDD" android:textSize="16sp" android:maxLines="3" android:ellipsize="end"/>
+ <TextView android:id="@+id/widget_reflection" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="Open GitaWall for today's wisdom." android:textColor="#BEB9B0" android:textSize="11sp" android:maxLines="3" android:ellipsize="end"/>
+</LinearLayout>
